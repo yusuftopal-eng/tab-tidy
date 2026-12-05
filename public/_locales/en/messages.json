@@ -1,0 +1,134 @@
+{
+  "extName": {
+    "message": "Tab Tidy"
+  },
+  "extDescription": {
+    "message": "Search open tabs instantly, close duplicates, save sessions and free memory from idle tabs."
+  },
+  "cmdOpen": {
+    "message": "Open tab search"
+  },
+  "cmdDuplicates": {
+    "message": "Close duplicate tabs"
+  },
+  "badgeTitle": {
+    "message": "$P1$ duplicate tabs",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "menuNeverSuspend": {
+    "message": "Never suspend tabs on this site"
+  },
+  "searchPlaceholder": {
+    "message": "Search tabs… (↑ ↓ and Enter)"
+  },
+  "tabCount": {
+    "message": "$P1$ tabs",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noResults": {
+    "message": "No matching tabs"
+  },
+  "tagSuspended": {
+    "message": "suspended"
+  },
+  "closeDuplicates": {
+    "message": "Close duplicates ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDuplicates": {
+    "message": "No duplicate tabs"
+  },
+  "saveSession": {
+    "message": "Save session"
+  },
+  "sessions": {
+    "message": "Saved sessions"
+  },
+  "noSessions": {
+    "message": "No saved sessions yet"
+  },
+  "sessionMeta": {
+    "message": "$P1$ tabs · $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "restore": {
+    "message": "Restore"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "closedN": {
+    "message": "Closed $P1$ tabs",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedSession": {
+    "message": "Saved: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTitle": {
+    "message": "Tab Tidy settings"
+  },
+  "suspendLegend": {
+    "message": "Suspend idle tabs"
+  },
+  "suspendEnabled": {
+    "message": "Free memory from tabs that have not been used for a while"
+  },
+  "suspendHint": {
+    "message": "Tabs stay open and reload when clicked. Active, pinned and audible tabs are never touched."
+  },
+  "suspendAfter": {
+    "message": "After this many minutes:"
+  },
+  "allowList": {
+    "message": "Never suspend these sites (one domain per line)"
+  },
+  "duplicatesLegend": {
+    "message": "Duplicate tabs"
+  },
+  "ignoreHash": {
+    "message": "Ignore in-page anchors (#section)"
+  },
+  "ignoreTracking": {
+    "message": "Ignore tracking parameters (utm_, fbclid…)"
+  },
+  "showBadge": {
+    "message": "Show duplicate count on the icon"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "saved": {
+    "message": "Saved"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "extName": {
+    "message": "Tab Tidy — Sekme Düzenleyici"
+  },
+  "extDescription": {
+    "message": "Sekmeler arasında anında arayın, tekrar eden sekmeleri kapatın, oturumları kaydedin ve boştaki sekmelerin belleğini boşaltın."
+  },
+  "cmdOpen": {
+    "message": "Sekme aramayı aç"
+  },
+  "cmdDuplicates": {
+    "message": "Tekrar eden sekmeleri kapat"
+  },
+  "badgeTitle": {
+    "message": "$P1$ tekrar eden sekme",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "menuNeverSuspend": {
+    "message": "Bu sitedeki sekmeleri hiç askıya alma"
+  },
+  "searchPlaceholder": {
+    "message": "Sekme ara… (↑ ↓ ve Enter)"
+  },
+  "tabCount": {
+    "message": "$P1$ sekme",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noResults": {
+    "message": "Eşleşen sekme yok"
+  },
+  "tagSuspended": {
+    "message": "askıda"
+  },
+  "closeDuplicates": {
+    "message": "Tekrarları kapat ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDuplicates": {
+    "message": "Tekrar eden sekme yok"
+  },
+  "saveSession": {
+    "message": "Oturumu kaydet"
+  },
+  "sessions": {
+    "message": "Kayıtlı oturumlar"
+  },
+  "noSessions": {
+    "message": "Henüz kayıtlı oturum yok"
+  },
+  "sessionMeta": {
+    "message": "$P1$ sekme · $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "restore": {
+    "message": "Geri yükle"
+  },
+  "delete": {
+    "message": "Sil"
+  },
+  "settings": {
+    "message": "Ayarlar"
+  },
+  "closedN": {
+    "message": "$P1$ sekme kapatıldı",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedSession": {
+    "message": "Kaydedildi: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTitle": {
+    "message": "Tab Tidy ayarları"
+  },
+  "suspendLegend": {
+    "message": "Boştaki sekmeleri askıya al"
+  },
+  "suspendEnabled": {
+    "message": "Uzun süre kullanılmayan sekmelerin belleğini boşalt"
+  },
+  "suspendHint": {
+    "message": "Sekme kapanmaz; tıklayınca yeniden yüklenir. Etkin, sabitlenmiş ve ses çalan sekmelere dokunulmaz."
+  },
+  "suspendAfter": {
+    "message": "Şu kadar dakika sonra:"
+  },
+  "allowList": {
+    "message": "Hiç askıya alınmayacak siteler (her satıra bir alan adı)"
+  },
+  "duplicatesLegend": {
+    "message": "Tekrar eden sekmeler"
+  },
+  "ignoreHash": {
+    "message": "Sayfa içi bağlantıları (#bölüm) yok say"
+  },
+  "ignoreTracking": {
+    "message": "İzleme parametrelerini (utm_, fbclid…) yok say"
+  },
+  "showBadge": {
+    "message": "Simgede tekrar sayısını göster"
+  },
+  "save": {
+    "message": "Kaydet"
+  },
+  "saved": {
+    "message": "Kaydedildi"
+  }
+}

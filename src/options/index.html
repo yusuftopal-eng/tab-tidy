@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Tab Tidy</title>
+    <link rel="stylesheet" href="../ui.css" />
+    <style>
+      body {
+        max-width: 640px;
+        margin: 0 auto;
+        padding: 28px 20px;
+        display: grid;
+        gap: 22px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 22px;
+      }
+      fieldset {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 16px;
+        display: grid;
+        gap: 12px;
+      }
+      legend {
+        font-weight: 700;
+        padding: 0 6px;
+      }
+      label {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+      textarea {
+        font: inherit;
+        color: var(--ink);
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 8px;
+        min-height: 90px;
+        width: 100%;
+      }
+      .hint {
+        color: var(--muted);
+        font-size: 12px;
+        margin: -6px 0 0 28px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="title"></h1>
+    <form id="form">
+      <fieldset>
+        <legend id="suspend-legend"></legend>
+        <label><input type="checkbox" id="suspend-enabled" /> <span id="suspend-enabled-label"></span></label>
+        <p class="hint" id="suspend-hint"></p>
+        <label
+          ><span id="minutes-label"></span>
+          <input type="number" id="minutes" min="5" max="1440" step="5" style="width: 90px"
+        /></label>
+        <label for="allow" id="allow-label" style="display: block"></label>
+        <textarea id="allow" spellcheck="false"></textarea>
+      </fieldset>
+      <fieldset>
+        <legend id="dup-legend"></legend>
+        <label><input type="checkbox" id="ignore-hash" /> <span id="ignore-hash-label"></span></label>
+        <label><input type="checkbox" id="ignore-tracking" /> <span id="ignore-tracking-label"></span></label>
+        <label><input type="checkbox" id="badge" /> <span id="badge-label"></span></label>
+      </fieldset>
+      <p><button class="btn primary" id="save"></button> <span id="saved" class="muted" aria-live="polite"></span></p>
+    </form>
+    <script type="module" src="./options.ts"></script>
+  </body>
+</html>

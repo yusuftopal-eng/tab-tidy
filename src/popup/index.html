@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../ui.css" />
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <header>
+      <input id="q" type="search" autofocus autocomplete="off" />
+      <span id="count" class="muted"></span>
+    </header>
+    <ul id="results" role="listbox"></ul>
+    <section class="actions">
+      <button id="dupes" class="btn"></button>
+      <button id="save" class="btn primary"></button>
+    </section>
+    <section>
+      <h2 id="sessions-title"></h2>
+      <ul id="sessions"></ul>
+    </section>
+    <footer><a id="options" href="#"></a><span id="status" class="muted" aria-live="polite"></span></footer>
+    <script type="module" src="./popup.ts"></script>
+  </body>
+</html>
